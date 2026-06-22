@@ -236,7 +236,7 @@ private fun PreviewImage(imagePreview: ImagePreview) {
             .background(MaterialTheme.colorScheme.surfaceContainer)
     ) {
         Icon(
-            painter = painterResource(R.drawable.icon_empty_list),
+            painter = painterResource(R.drawable.capy_sleep_z2),
             contentDescription = null,
             tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
             modifier = Modifier.size(
